@@ -404,17 +404,12 @@ export default function Settings() {
         setAiLogs(data);
       } else {
         const local = getLocalLogs();
-        if (local && local.length > 0) {
-          setAiLogs(local);
-        } else {
-          const seed = getSeedLogs();
-          setAiLogs(seed);
-        }
+        setAiLogs(local || []);
       }
     } catch (err) {
-      console.warn("Fetch AI logs fallback to local/seed:", err);
+      console.warn("Fetch AI logs fallback to local:", err);
       const local = getLocalLogs();
-      setAiLogs(local || getSeedLogs());
+      setAiLogs(local || []);
     } finally {
       setLoadingLogs(false);
     }
