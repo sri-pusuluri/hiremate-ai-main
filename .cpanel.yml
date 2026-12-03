@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - export PATH=/opt/alt/alt-nodejs20/root/usr/bin:$PATH
+    - export DEPLOYPATH=/home/d22464/hiresortai.zool.in/public_html/
+    - npm install
+    - npm run build
+    - /bin/rsync -av --delete dist/ $DEPLOYPATH
