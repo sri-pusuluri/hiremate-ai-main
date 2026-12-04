@@ -230,12 +230,13 @@ export default function Auth() {
         <div className="hidden lg:flex lg:col-span-6 xl:col-span-7 h-full flex-col justify-between py-4 select-none text-white">
           {/* Exclusive Top Branding on the Sky Hero */}
           <div className="flex items-center">
-            <div className="rounded-2xl flex items-center justify-center">
-              <img
-                src="/images/sahab-hiresortai-logo-v2.png"
-                alt="HireSortAi by Zool"
-                className="h-10 sm:h-12 w-auto object-contain block select-none"
-              />
+            <div className="flex flex-col select-none">
+              <span className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-none">
+                HireSort<span className="text-blue-400">Ai</span>
+              </span>
+              <span className="text-[11px] font-medium text-slate-300 tracking-wide mt-1">
+                Powered by Zool
+              </span>
             </div>
           </div>
 
@@ -279,12 +280,13 @@ export default function Auth() {
           <div className="w-full max-w-md rounded-3xl bg-white/90 dark:bg-slate-900/90 backdrop-blur-2xl border border-white/60 dark:border-white/10 shadow-2xl shadow-black/30 p-6 sm:p-7 flex flex-col gap-3.5 overflow-hidden">
             {/* Mobile logo fallback */}
             <div className="flex items-center lg:hidden mb-1">
-              <div className="px-3 py-1.5 rounded-xl bg-white border border-border/80 flex items-center justify-center shadow-xs">
-                <img
-                  src="/images/sahab-hiresortai-logo.png"
-                  alt="HireSortAi by Zool"
-                  className="h-8 w-auto object-contain block"
-                />
+              <div className="flex flex-col select-none">
+                <span className="text-xl font-extrabold tracking-tight text-foreground leading-none">
+                  HireSort<span className="text-primary">Ai</span>
+                </span>
+                <span className="text-[10px] font-medium text-muted-foreground tracking-wide mt-0.5">
+                  Powered by Zool
+                </span>
               </div>
             </div>
 

@@ -118,17 +118,14 @@ export function AppSidebar({ currentView, onNavigate }: SidebarProps) {
       {/* Logo & Tenant Context */}
       <div className="p-4 border-b border-sidebar-border shrink-0">
         <div className="flex items-center gap-3">
-          <div className="flex items-center justify-center shrink-0">
-            <img
-              src="/images/sahab-hiresortai-logo-v2.png"
-              alt="HireSortAi by Zool"
-              className="h-12 w-auto max-w-[220px] object-contain block"
-            />
+          <div className="flex flex-col select-none">
+            <span className="text-xl font-extrabold tracking-tight text-sidebar-foreground leading-none">
+              HireSort<span className="text-blue-400">Ai</span>
+            </span>
+            <span className="text-[10px] font-medium text-sidebar-foreground/60 tracking-wide mt-0.5">
+              Powered by Zool
+            </span>
           </div>
-          {/* <div className="min-w-0 flex-1 hidden">
-            <span className="font-bold text-sm leading-none text-sidebar-foreground truncate block">HireSortAi by Zool</span>
-            <div className="text-[10px] text-sidebar-foreground/60 font-medium truncate mt-0.5">ATS & GenAI Hiring</div>
-          </div> */}
         </div>
 
         {/* Current Active Tenant Context & Switcher */}
