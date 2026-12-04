@@ -536,7 +536,7 @@ export function HireSortApp() {
       case 'edge-states':
         return { title: 'Edge States', subtitle: 'Handling exceptional scenarios' };
       default:
-        return { title: 'Sahab Portal', subtitle: '' };
+        return { title: 'HireSortAi by Zool', subtitle: '' };
     }
   };
 

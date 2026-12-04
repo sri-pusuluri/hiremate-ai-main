@@ -1,0 +1,372 @@
+{
+  "tick": 162,
+  "startedAt": "2026-12-04T09:32:44.101Z",
+  "lastTickAt": "2026-12-04T11:02:17.391Z",
+  "totalAgentsSeen": 2,
+  "totalTicks": 162,
+  "totalErrors": 0,
+  "totalDispatches": 17,
+  "vendorStats": {},
+  "skippedTicks": 0,
+  "lastSkippedAt": null,
+  "lockOwner": "orchestrator-loop-f38b5a",
+  "runtimeHealth": {
+    "schema": "autoclaw.runtime-health.v1",
+    "window": [
+      {
+        "seq": 114,
+        "at": "2026-12-04T10:37:47.138Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 28
+      },
+      {
+        "seq": 115,
+        "at": "2026-12-04T10:38:17.139Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 27
+      },
+      {
+        "seq": 116,
+        "at": "2026-12-04T10:38:47.194Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 81
+      },
+      {
+        "seq": 117,
+        "at": "2026-12-04T10:39:17.182Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 64
+      },
+      {
+        "seq": 118,
+        "at": "2026-12-04T10:39:47.630Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 415
+      },
+      {
+        "seq": 119,
+        "at": "2026-12-04T10:40:17.215Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 31
+      },
+      {
+        "seq": 120,
+        "at": "2026-12-04T10:40:47.220Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 28
+      },
+      {
+        "seq": 121,
+        "at": "2026-12-04T10:41:17.304Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 112
+      },
+      {
+        "seq": 122,
+        "at": "2026-12-04T10:41:47.216Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 19
+      },
+      {
+        "seq": 123,
+        "at": "2026-12-04T10:42:17.218Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 15
+      },
+      {
+        "seq": 124,
+        "at": "2026-12-04T10:42:47.224Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 15
+      },
+      {
+        "seq": 125,
+        "at": "2026-12-04T10:43:17.239Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 27
+      },
+      {
+        "seq": 126,
+        "at": "2026-12-04T10:43:47.239Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 24
+      },
+      {
+        "seq": 127,
+        "at": "2026-12-04T10:44:17.237Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 18
+      },
+      {
+        "seq": 128,
+        "at": "2026-12-04T10:44:47.244Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 18
+      },
+      {
+        "seq": 129,
+        "at": "2026-12-04T10:45:17.245Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 17
+      },
+      {
+        "seq": 130,
+        "at": "2026-12-04T10:45:47.246Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 17
+      },
+      {
+        "seq": 131,
+        "at": "2026-12-04T10:46:17.250Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 15
+      },
+      {
+        "seq": 132,
+        "at": "2026-12-04T10:46:47.357Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 117
+      },
+      {
+        "seq": 133,
+        "at": "2026-12-04T10:47:17.267Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 20
+      },
+      {
+        "seq": 134,
+        "at": "2026-12-04T10:47:47.269Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 16
+      },
+      {
+        "seq": 135,
+        "at": "2026-12-04T10:48:17.277Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 17
+      },
+      {
+        "seq": 136,
+        "at": "2026-12-04T10:48:47.284Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 20
+      },
+      {
+        "seq": 137,
+        "at": "2026-12-04T10:49:17.289Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 19
+      },
+      {
+        "seq": 138,
+        "at": "2026-12-04T10:49:47.308Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 31
+      },
+      {
+        "seq": 139,
+        "at": "2026-12-04T10:50:17.338Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 61
+      },
+      {
+        "seq": 140,
+        "at": "2026-12-04T10:50:47.427Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 143
+      },
+      {
+        "seq": 141,
+        "at": "2026-12-04T10:51:17.406Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 113
+      },
+      {
+        "seq": 142,
+        "at": "2026-12-04T10:51:47.350Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 63
+      },
+      {
+        "seq": 143,
+        "at": "2026-12-04T10:52:17.446Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 155
+      },
+      {
+        "seq": 144,
+        "at": "2026-12-04T10:52:47.313Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 18
+      },
+      {
+        "seq": 145,
+        "at": "2026-12-04T10:53:17.315Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 15
+      },
+      {
+        "seq": 146,
+        "at": "2026-12-04T10:53:47.321Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 15
+      },
+      {
+        "seq": 147,
+        "at": "2026-12-04T10:54:17.330Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 20
+      },
+      {
+        "seq": 148,
+        "at": "2026-12-04T10:54:47.332Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 18
+      },
+      {
+        "seq": 149,
+        "at": "2026-12-04T10:55:17.343Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 25
+      },
+      {
+        "seq": 150,
+        "at": "2026-12-04T10:55:47.344Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 25
+      },
+      {
+        "seq": 151,
+        "at": "2026-12-04T10:56:17.343Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 19
+      },
+      {
+        "seq": 152,
+        "at": "2026-12-04T10:56:47.356Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 29
+      },
+      {
+        "seq": 153,
+        "at": "2026-12-04T10:57:17.347Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 18
+      },
+      {
+        "seq": 154,
+        "at": "2026-12-04T10:57:47.462Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 126
+      },
+      {
+        "seq": 155,
+        "at": "2026-12-04T10:58:17.362Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 23
+      },
+      {
+        "seq": 156,
+        "at": "2026-12-04T10:58:47.371Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 32
+      },
+      {
+        "seq": 157,
+        "at": "2026-12-04T10:59:17.364Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 20
+      },
+      {
+        "seq": 158,
+        "at": "2026-12-04T10:59:47.374Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 28
+      },
+      {
+        "seq": 159,
+        "at": "2026-12-04T11:00:17.376Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 24
+      },
+      {
+        "seq": 160,
+        "at": "2026-12-04T11:00:47.394Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 36
+      },
+      {
+        "seq": 161,
+        "at": "2026-12-04T11:01:17.391Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 29
+      },
+      {
+        "seq": 162,
+        "at": "2026-12-04T11:01:47.386Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 23
+      },
+      {
+        "seq": 163,
+        "at": "2026-12-04T11:02:17.391Z",
+        "ok": true,
+        "errors": 0,
+        "durationMs": 26
+      }
+    ],
+    "seq": 163,
+    "windowMax": 50,
+    "acks": [],
+    "ackedThroughSeq": 0
+  }
+}

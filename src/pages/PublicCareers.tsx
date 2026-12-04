@@ -110,7 +110,7 @@ export default function PublicCareers() {
           const isPlatformSlug = normalizedSlug === 'platform' || normalizedSlug === 'sahab';
           setClient({
             ...DEFAULT_ZOOL_CLIENT,
-            name: isPlatformSlug ? 'Sahab Portal' : normalizedSlug.charAt(0).toUpperCase() + normalizedSlug.slice(1),
+            name: isPlatformSlug ? 'HireSortAi by Zool' : normalizedSlug.charAt(0).toUpperCase() + normalizedSlug.slice(1),
             slug: normalizedSlug,
             status: 'active',
             allowedDomains: allowedDomainsList,
@@ -408,7 +408,7 @@ export default function PublicCareers() {
             <Link to={`/careers/${slug}`} className="flex items-center gap-2.5 group">
               {isZool || isPlatform ? (
                 <TenantBrandLogo
-                  client={isPlatform ? { ...client, name: 'Sahab Portal', slug: 'platform' } : client}
+                  client={isPlatform ? { ...client, name: 'HireSortAi by Zool', slug: 'platform' } : client}
                   variant="full"
                   size="md"
                   showBorder={false}
@@ -445,7 +445,7 @@ export default function PublicCareers() {
           <div className="flex items-center gap-3">
             {isZool || isPlatform ? (
               <TenantBrandLogo
-                client={isPlatform ? { ...client, name: 'Sahab Portal', slug: 'platform' } : client}
+                client={isPlatform ? { ...client, name: 'HireSortAi by Zool', slug: 'platform' } : client}
                 variant="full"
                 size="md"
                 showBorder={false}
@@ -496,7 +496,7 @@ export default function PublicCareers() {
             {/* Prominent Client Brand Logo */}
             <div className="py-2 flex justify-center hover:scale-105 transition-transform duration-200 hidden">
               <TenantBrandLogo
-                client={isPlatform ? { ...client, name: 'Sahab Portal', slug: 'platform' } : client}
+                client={isPlatform ? { ...client, name: 'HireSortAi by Zool', slug: 'platform' } : client}
                 variant="full"
                 size="hero"
                 showBorder={false}
@@ -509,7 +509,7 @@ export default function PublicCareers() {
                 style={{ backgroundColor: client.themeColor || '#2563eb' }}
               />
               <span className="text-xs font-bold uppercase tracking-wider text-foreground">
-                Careers at {isPlatform ? 'Sahab Portal' : client.name}
+                Careers at {isPlatform ? 'HireSortAi by Zool' : client.name}
               </span>
             </div>
 
@@ -582,7 +582,7 @@ export default function PublicCareers() {
         <div className="space-y-4">
           <div className="flex items-center justify-between text-xs text-muted-foreground font-medium uppercase tracking-wider px-1">
             <span>Open Opportunities ({filteredJobs.length})</span>
-            <span>Powered by Sahab Portal</span>
+            <span>Powered by HireSortAi by Zool</span>
           </div>
 
           {filteredJobs.map((job) => (
@@ -725,7 +725,7 @@ export default function PublicCareers() {
             <div className="flex items-center gap-2.5">
               {isZool || isPlatform ? (
                 <div className="flex items-center gap-2">
-                  <TenantBrandLogo client={isPlatform ? { ...client, name: 'Sahab Portal', slug: 'platform' } : client} variant="full" size="sm" showBorder={false} />
+                  <TenantBrandLogo client={isPlatform ? { ...client, name: 'HireSortAi by Zool', slug: 'platform' } : client} variant="full" size="sm" showBorder={false} />
                   <span className="font-semibold text-muted-foreground text-xs uppercase tracking-wider pl-2 border-l border-border/60">Careers</span>
                 </div>
               ) : (
@@ -735,11 +735,11 @@ export default function PublicCareers() {
                 </>
               )}
             </div>
-            <p>© {new Date().getFullYear()} {isPlatform ? 'Sahab Portal' : client.name}. Multi-Tenant ATS powered by Sahab Portal.</p>
+            <p>© {new Date().getFullYear()} {isPlatform ? 'HireSortAi by Zool' : client.name}. Multi-Tenant ATS powered by HireSortAi by Zool.</p>
             <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
               <span>Careers Portal</span>
               <span>•</span>
-              <span className="font-medium text-foreground">{isPlatform ? 'Sahab Portal' : client.name}</span>
+              <span className="font-medium text-foreground">{isPlatform ? 'HireSortAi by Zool' : client.name}</span>
             </div>
           </div>
         </footer>

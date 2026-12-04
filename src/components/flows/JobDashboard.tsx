@@ -1188,7 +1188,7 @@ function JobCard({ job, onSelect, onEnableHireSort, onViewJD, onEmbed, onDelete,
             title="Re-run AI candidate screening"
           >
             <Sparkles className="w-3 h-3 text-muted-foreground" />
-            <span>{job.hireSortEnabled ? "Re-enable Sahab Portal AI" : "Enable Sahab Portal AI"}</span>
+            <span>{job.hireSortEnabled ? "Re-enable HireSortAi by Zool AI" : "Enable HireSortAi by Zool AI"}</span>
           </Button>
 
           <Button 

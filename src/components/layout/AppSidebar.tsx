@@ -121,12 +121,12 @@ export function AppSidebar({ currentView, onNavigate }: SidebarProps) {
           <div className="flex items-center justify-center shrink-0">
             <img
               src="/images/sahab-hiresortai-logo-v2.png"
-              alt="Sahab Portal"
+              alt="HireSortAi by Zool"
               className="h-12 w-auto max-w-[220px] object-contain block"
             />
           </div>
           {/* <div className="min-w-0 flex-1 hidden">
-            <span className="font-bold text-sm leading-none text-sidebar-foreground truncate block">Sahab Portal</span>
+            <span className="font-bold text-sm leading-none text-sidebar-foreground truncate block">HireSortAi by Zool</span>
             <div className="text-[10px] text-sidebar-foreground/60 font-medium truncate mt-0.5">ATS & GenAI Hiring</div>
           </div> */}
         </div>
@@ -146,7 +146,7 @@ export function AppSidebar({ currentView, onNavigate }: SidebarProps) {
                         <Globe className="w-3 h-3" />
                       </div>
                       <span className="truncate text-xs font-semibold text-sidebar-foreground group-hover:text-primary transition-colors">
-                        Sahab Platform HQ
+                        HireSortAi by Zool
                       </span>
                     </div>
                     <div className="flex items-center gap-1.5 shrink-0">
@@ -189,7 +189,7 @@ export function AppSidebar({ currentView, onNavigate }: SidebarProps) {
                     <Globe className="w-3 h-3" />
                   </div>
                   <div className="truncate">
-                    <div className="text-xs font-semibold">Sahab Platform HQ</div>
+                    <div className="text-xs font-semibold">HireSortAi by Zool</div>
                     <div className="text-[10px] text-muted-foreground">Global Overview & All Tenants</div>
                   </div>
                 </div>

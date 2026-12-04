@@ -101,7 +101,7 @@ export default function TenantBrandLogo({
     !effectiveLogoUrl.startsWith('/images/') &&
     effectiveLogoUrl.trim().length > 0;
 
-  // 0. Official Sahab Portal Brand Logo
+  // 0. Official HireSortAi by Zool Brand Logo
   if (isSahab && !imageError) {
     const useIcon = !useFullVariant && (size === 'xs' || size === 'sm');
     return (

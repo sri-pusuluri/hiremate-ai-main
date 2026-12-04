@@ -1,0 +1,190 @@
+{
+  "schema": "autoclaw.contextPack.v1",
+  "markdown_path": ".autoclaw/orchestrator/sprints/next-antigravity.context.md",
+  "generated_at": "2026-12-04T10:57:47.345Z",
+  "workspace_root_hash": "c02ba983f4ab4708",
+  "scope": {
+    "task": "Next available work for antigravity: Auto-dispatched by orchestrator-loop. Agent antigravity is idle.",
+    "agent_id": "antigravity",
+    "sprint": 1,
+    "task_ids": [
+      "next-antigravity"
+    ]
+  },
+  "mode": "balanced",
+  "query_mode": "balanced",
+  "degraded": true,
+  "notes": [
+    "Code retrieval unavailable (vector backend degraded).",
+    "mode: balanced",
+    "query-mode: balanced"
+  ],
+  "evidence": [
+    {
+      "id": "kg:0",
+      "kind": "kg",
+      "source_ref": "kg:dispatch:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity-1796376772340-d9a7c34e",
+      "score": 0.25,
+      "captured_at": "2026-12-04T09:32:53.063Z",
+      "freshness": "current",
+      "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+    },
+    {
+      "id": "kg:1",
+      "kind": "kg",
+      "source_ref": "kg:evt:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity:progress:next-antigravity-1796376772340-d9a7c34e",
+      "score": 0.25,
+      "captured_at": "2026-12-04T09:32:55.397Z",
+      "freshness": "current",
+      "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+    },
+    {
+      "id": "kg:2",
+      "kind": "kg",
+      "source_ref": "kg:dispatch:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity-1796377094095-eb09a496",
+      "score": 0.25,
+      "captured_at": "2026-12-04T09:38:14.136Z",
+      "freshness": "current",
+      "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+    },
+    {
+      "id": "kg:3",
+      "kind": "kg",
+      "source_ref": "kg:evt:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity:progress:next-antigravity-1796377094095-eb09a496",
+      "score": 0.25,
+      "captured_at": "2026-12-04T09:38:14.178Z",
+      "freshness": "current",
+      "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+    },
+    {
+      "id": "kg:4",
+      "kind": "kg",
+      "source_ref": "kg:dispatch:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity-1796377396320-f41b3925",
+      "score": 0.25,
+      "captured_at": "2026-12-04T09:43:16.424Z",
+      "freshness": "current",
+      "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+    },
+    {
+      "id": "kg:5",
+      "kind": "kg",
+      "source_ref": "kg:evt:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity:progress:next-antigravity-1796377396320-f41b3925",
+      "score": 0.25,
+      "captured_at": "2026-12-04T09:43:16.592Z",
+      "freshness": "current",
+      "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+    }
+  ],
+  "hashes": [
+    {
+      "evidence_id": "kg:0",
+      "content_hash": "bfa27658e9fbf1521bacf4e27b54ad4bc5381916a7b5dbc59c23ef46a9180e10",
+      "source_hash": "2f82d052ead4c6ff681f859c38f2732b01e1af0dd28f2e98ffebba81c1be2abb"
+    },
+    {
+      "evidence_id": "kg:1",
+      "content_hash": "bfa27658e9fbf1521bacf4e27b54ad4bc5381916a7b5dbc59c23ef46a9180e10",
+      "source_hash": "b6676e233246b41bb612e396e4dc0135868aecb81f1bc184a17055050527995e"
+    },
+    {
+      "evidence_id": "kg:2",
+      "content_hash": "bfa27658e9fbf1521bacf4e27b54ad4bc5381916a7b5dbc59c23ef46a9180e10",
+      "source_hash": "71646affb587ec5320f52ccc9cca705c9917cef18a03fd76899b8176d8a1b4a8"
+    },
+    {
+      "evidence_id": "kg:3",
+      "content_hash": "bfa27658e9fbf1521bacf4e27b54ad4bc5381916a7b5dbc59c23ef46a9180e10",
+      "source_hash": "195d64546f415bfb9bac9f3118d0d4360390dad45a0baef796403630cfc20085"
+    },
+    {
+      "evidence_id": "kg:4",
+      "content_hash": "bfa27658e9fbf1521bacf4e27b54ad4bc5381916a7b5dbc59c23ef46a9180e10",
+      "source_hash": "2c422f7805ba96d20c5b2e530781e132190f744f03179a33e76a240bbb393fa6"
+    },
+    {
+      "evidence_id": "kg:5",
+      "content_hash": "bfa27658e9fbf1521bacf4e27b54ad4bc5381916a7b5dbc59c23ef46a9180e10",
+      "source_hash": "95662336131c5e3fc6f17e9ed8493971a11864de6bdd2681ad45b03cecebe89e"
+    }
+  ],
+  "summary": {
+    "task": "Next available work for antigravity: Auto-dispatched by orchestrator-loop. Agent antigravity is idle.",
+    "agent_id": "antigravity",
+    "sprint": 1,
+    "task_ids": [
+      "next-antigravity"
+    ],
+    "used_code": false,
+    "code_hits": 0,
+    "learning_hits": 0,
+    "kg_hits": 6,
+    "degraded": true,
+    "notes": [
+      "Code retrieval unavailable (vector backend degraded).",
+      "mode: balanced",
+      "query-mode: balanced"
+    ],
+    "generated_at": "2026-12-04T10:57:47.345Z",
+    "mode": "balanced",
+    "spine_block_ids": [
+      "ctx:/volumes/workspace/projects/2026/hiremate-ai-main:project:root"
+    ],
+    "query_mode": "balanced",
+    "evidence": [
+      {
+        "id": "kg:0",
+        "kind": "kg",
+        "source_ref": "kg:dispatch:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity-1796376772340-d9a7c34e",
+        "score": 0.25,
+        "captured_at": "2026-12-04T09:32:53.063Z",
+        "freshness": "current",
+        "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+      },
+      {
+        "id": "kg:1",
+        "kind": "kg",
+        "source_ref": "kg:evt:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity:progress:next-antigravity-1796376772340-d9a7c34e",
+        "score": 0.25,
+        "captured_at": "2026-12-04T09:32:55.397Z",
+        "freshness": "current",
+        "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+      },
+      {
+        "id": "kg:2",
+        "kind": "kg",
+        "source_ref": "kg:dispatch:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity-1796377094095-eb09a496",
+        "score": 0.25,
+        "captured_at": "2026-12-04T09:38:14.136Z",
+        "freshness": "current",
+        "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+      },
+      {
+        "id": "kg:3",
+        "kind": "kg",
+        "source_ref": "kg:evt:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity:progress:next-antigravity-1796377094095-eb09a496",
+        "score": 0.25,
+        "captured_at": "2026-12-04T09:38:14.178Z",
+        "freshness": "current",
+        "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+      },
+      {
+        "id": "kg:4",
+        "kind": "kg",
+        "source_ref": "kg:dispatch:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity-1796377396320-f41b3925",
+        "score": 0.25,
+        "captured_at": "2026-12-04T09:43:16.424Z",
+        "freshness": "current",
+        "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+      },
+      {
+        "id": "kg:5",
+        "kind": "kg",
+        "source_ref": "kg:evt:/Volumes/Workspace/Projects/2026/hiremate-ai-main:next-antigravity:progress:next-antigravity-1796377396320-f41b3925",
+        "score": 0.25,
+        "captured_at": "2026-12-04T09:43:16.592Z",
+        "freshness": "current",
+        "included_reason": "durable KG fact ranked by hybrid fusion (balanced)"
+      }
+    ]
+  }
+}

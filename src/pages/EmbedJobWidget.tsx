@@ -397,7 +397,7 @@ export default function EmbedJobWidget() {
 
           <div className="text-center pt-2">
             <span className="text-[10px] text-muted-foreground">
-              Powered by Sahab Portal • Application Tracking System
+              Powered by HireSortAi by Zool • Application Tracking System
             </span>
           </div>
         </CardContent>

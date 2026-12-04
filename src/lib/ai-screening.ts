@@ -919,7 +919,7 @@ Output ONLY valid JSON without markdown wrapping.`;
   // Option C: Client OpenAI Key
   if (!result && (selectedProvider === 'auto' || selectedProvider === 'openai')) {
     if (!openaiKey && selectedProvider === 'openai') {
-      throw new Error(`OpenAI API key not configured. Please add your OpenAI API key in Settings -> Sahab Portal AI or select Deterministic ATS.`);
+      throw new Error(`OpenAI API key not configured. Please add your OpenAI API key in Settings -> HireSortAi by Zool AI or select Deterministic ATS.`);
     }
 
     if (openaiKey) {
@@ -1005,7 +1005,7 @@ Output ONLY valid JSON without markdown wrapping.`;
   // Option D: Client Gemini Key
   if (!result && (selectedProvider === 'auto' || selectedProvider === 'gemini')) {
     if (!geminiKey && selectedProvider === 'gemini') {
-      throw new Error(`Google Gemini API key not configured. Please add your Gemini API key in Settings -> Sahab Portal AI or your .env file.`);
+      throw new Error(`Google Gemini API key not configured. Please add your Gemini API key in Settings -> HireSortAi by Zool AI or your .env file.`);
     }
 
     if (geminiKey) {
@@ -1062,7 +1062,7 @@ Output ONLY valid JSON without markdown wrapping.`;
   // Option E: Client Anthropic Claude Key
   if (!result && (selectedProvider === 'auto' || selectedProvider === 'claude')) {
     if (!claudeKey && selectedProvider === 'claude') {
-      throw new Error(`Anthropic Claude API key not configured. Please add your Claude API key in Settings -> Sahab Portal AI.`);
+      throw new Error(`Anthropic Claude API key not configured. Please add your Claude API key in Settings -> HireSortAi by Zool AI.`);
     }
 
     if (claudeKey) {

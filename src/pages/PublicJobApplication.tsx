@@ -702,7 +702,7 @@ export default function PublicJobApplication() {
             className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-muted-foreground hover:text-primary transition-colors group"
           >
             <ArrowLeft className="w-4 h-4 group-hover:-translate-x-0.5 transition-transform" />
-            <span>All {isPlatform ? 'Sahab Portal' : client.name} Jobs</span>
+            <span>All {isPlatform ? 'HireSortAi by Zool' : client.name} Jobs</span>
           </Link>
 
           <div className="flex items-center gap-3">
@@ -726,7 +726,7 @@ export default function PublicJobApplication() {
 
             <div className="hidden sm:flex items-center gap-2.5 pl-2 border-l border-border/60">
               {isZool || isPlatform ? (
-                <TenantBrandLogo client={isPlatform ? { ...client, name: 'Sahab Portal', slug: 'platform' } : client} variant="full" size="sm" showBorder={false} />
+                <TenantBrandLogo client={isPlatform ? { ...client, name: 'HireSortAi by Zool', slug: 'platform' } : client} variant="full" size="sm" showBorder={false} />
               ) : (
                 <>
                   <TenantBrandLogo client={client} size="sm" />
@@ -1397,7 +1397,7 @@ export default function PublicJobApplication() {
               </>
             )}
           </div>
-          <p>© {new Date().getFullYear()} {client.name}. Powered by Sahab Portal Enterprise ATS.</p>
+          <p>© {new Date().getFullYear()} {client.name}. Powered by HireSortAi by Zool Enterprise ATS.</p>
           <div className="flex items-center gap-4 text-xs">
             <Link to={`/careers/${client.slug}`} className="hover:underline text-foreground">
               All Open Positions

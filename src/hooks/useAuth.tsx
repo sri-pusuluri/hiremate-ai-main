@@ -11,7 +11,7 @@ export type AppRole = 'super_admin' | 'admin' | 'client_admin' | 'recruiter';
 
 export const HIRESORT_PLATFORM_CLIENT: ClientTenant = {
   id: 'hiresort-platform-hq',
-  name: 'Sahab Portal Platform HQ',
+  name: 'HireSortAi by Zool',
   slug: 'platform',
   logoUrl: '/images/sahab-hiresortai-logo.png',
   themeColor: '#003ad9',

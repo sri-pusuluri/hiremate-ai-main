@@ -233,7 +233,7 @@ export default function Auth() {
             <div className="rounded-2xl flex items-center justify-center">
               <img
                 src="/images/sahab-hiresortai-logo-v2.png"
-                alt="Sahab Portal"
+                alt="HireSortAi by Zool"
                 className="h-10 sm:h-12 w-auto object-contain block select-none"
               />
             </div>
@@ -282,7 +282,7 @@ export default function Auth() {
               <div className="px-3 py-1.5 rounded-xl bg-white border border-border/80 flex items-center justify-center shadow-xs">
                 <img
                   src="/images/sahab-hiresortai-logo.png"
-                  alt="Sahab Portal"
+                  alt="HireSortAi by Zool"
                   className="h-8 w-auto object-contain block"
                 />
               </div>

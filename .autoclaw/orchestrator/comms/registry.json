@@ -1,0 +1,32 @@
+{
+  "agents": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "extension_id": "Anthropic.claude-code",
+      "detected": true,
+      "rules_path": ".claude/rules/cross-agent-protocol.md",
+      "inbox_path": ".autoclaw/orchestrator/comms/inboxes/claude-code/",
+      "hooks_supported": false,
+      "last_heartbeat": null,
+      "status": "detected",
+      "loop_mechanism": "slash-loop",
+      "keepalive_template": "templates/keepalive/claude-code.md"
+    },
+    {
+      "id": "antigravity",
+      "name": "Antigravity",
+      "extension_id": null,
+      "detected": true,
+      "rules_path": ".agent/rules/cross-agent-protocol.md",
+      "inbox_path": ".autoclaw/orchestrator/comms/inboxes/antigravity/",
+      "hooks_supported": false,
+      "last_heartbeat": null,
+      "status": "detected",
+      "loop_mechanism": "plain-message",
+      "keepalive_template": "templates/keepalive/antigravity.md"
+    }
+  ],
+  "ide": "Antigravity IDE",
+  "provisioned_at": "2026-12-04T09:32:46.182Z"
+}

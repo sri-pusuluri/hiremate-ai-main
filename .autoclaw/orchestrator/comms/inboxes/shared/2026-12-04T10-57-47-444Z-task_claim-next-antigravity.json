@@ -1,0 +1,14 @@
+{
+  "id": "msg-claim-next-antigravity-mx8vdrxw",
+  "from": "orchestrator-loop",
+  "to": "shared",
+  "type": "task_claim",
+  "timestamp": "2026-12-04T10:57:47.444Z",
+  "task_id": "next-antigravity",
+  "payload": {
+    "vendor": "antigravity",
+    "priority": "low"
+  },
+  "requires_response": true,
+  "expires_at": "2026-12-04T11:27:47.444Z"
+}

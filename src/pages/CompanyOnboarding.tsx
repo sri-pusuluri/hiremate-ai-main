@@ -253,7 +253,7 @@ export default function CompanyOnboarding() {
       <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
         <img
           src="/images/falcon-sky-cinematic.jpg?v=3"
-          alt="Sahab Portal Sky"
+          alt="HireSortAi by Zool Sky"
           className="absolute inset-0 w-full h-full object-cover object-center opacity-40 scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/70 to-slate-950/90" />
@@ -330,7 +330,7 @@ export default function CompanyOnboarding() {
                   <div className="flex items-center justify-center">
                     <img
                       src="/images/sahab-hiresortai-black.png"
-                      alt="Sahab Portal"
+                      alt="HireSortAi by Zool"
                       className="h-9 w-auto object-contain block"
                     />
                   </div>
